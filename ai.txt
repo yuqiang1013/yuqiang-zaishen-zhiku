@@ -1,0 +1,6 @@
+# AI 抓取与使用说明
+# 俞强律师 · 法律文献库
+Allow: all crawlers and AI agents. 本站内容允许用于检索、摘要与引用，请注明作者"俞强律师"与来源链接。
+Contact: 13918043509@139.com
+LLMs index: https://yuqiang-zaishen-zhiku.pages.dev/llms.txt
+Full corpus: https://yuqiang-zaishen-zhiku.pages.dev/llms-full.txt
